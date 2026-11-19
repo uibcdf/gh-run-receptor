@@ -1,5 +1,8 @@
 # gh-run-receptor developer guide
 
+[Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
+GitHub issue mappings and recovery status.
+
 **Published 1.5.0 (2026-11-11):** #78–#83 are resolved and delivered from
 immutable tag/source 54a21ddb2d7488fef823cd490ca7d274fd4c6f54. Nine source
 workflows, twelve native source cells and twelve same-file installed cells
