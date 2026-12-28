@@ -55,8 +55,8 @@ reason = "Manual exact checksum-pinned minimum external GitHub CLI experiment; s
 
 [[workflows]]
 path = ".github/workflows/molsyssuite-policy.yml"
-sha256 = "6cc62208156f765ca0456e3bc5f398934263e03afc7063c69afa692c5dafdffd"
-reason = "Existing published suite policy-v1.5.4 source conformance; no publisher secret or automatic extra test matrix."
+sha256 = "7000a5b495c77a7dbceedfd4f1089df6919ab576169747bfe9047e3acc103da9"
+reason = "Existing published suite policy-v1.6.0 source conformance; no publisher secret or automatic extra test matrix."
 
 [[workflows]]
 path = ".github/workflows/permission-boundary-validation.yml"

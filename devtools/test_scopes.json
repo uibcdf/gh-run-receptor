@@ -15429,8 +15429,8 @@
       "current_assertions": [
         {
           "line": 25,
-          "expression": "assert \"check-python-repository.yaml@policy-v1.5.4\" in workflow",
-          "sha256": "2714db77c2ccf7b2aadc4e54df3f7d3f3a306790d783c213b5aa125e9c356c5c"
+          "expression": "assert \"check-python-repository.yaml@policy-v1.6.0\" in workflow",
+          "sha256": "5076e28750916c10b1fa529788cdd96203b3ecd936c77fc84194dda5e3281260"
         }
       ],
       "parameterization": [],
